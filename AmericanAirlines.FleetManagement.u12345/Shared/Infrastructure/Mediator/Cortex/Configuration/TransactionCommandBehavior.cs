@@ -1,8 +1,8 @@
-using Acme.Center.Platform.Shared.Domain.Repositories;
+using AmericanAirlines.FleetManagement.u12345.Shared.Domain.Repositories;
 using Cortex.Mediator.Commands;
 using Microsoft.Extensions.Logging;
 
-namespace Acme.Center.Platform.Shared.Infrastructure.Mediator.Cortex.Configuration;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Mediator.Cortex.Configuration;
 
 /// <summary>
 ///     Pipeline behavior that automatically commits the unit of work after a command executes successfully.

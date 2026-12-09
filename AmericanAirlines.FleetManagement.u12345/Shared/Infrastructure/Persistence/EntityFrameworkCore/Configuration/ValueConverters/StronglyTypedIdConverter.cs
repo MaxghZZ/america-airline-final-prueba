@@ -1,8 +1,8 @@
-using Acme.Center.Platform.Shared.Domain.Model;
-using Acme.Center.Platform.Shared.Domain.Model.ValueObjects;
+using AmericanAirlines.FleetManagement.u12345.Shared.Domain.Model;
+using AmericanAirlines.FleetManagement.u12345.Shared.Domain.Model.ValueObjects;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
-namespace Acme.Center.Platform.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration.ValueConverters;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration.ValueConverters;
 
 /// <summary>
 ///     Value converter for strongly-typed identifiers to and from their primitive representation.

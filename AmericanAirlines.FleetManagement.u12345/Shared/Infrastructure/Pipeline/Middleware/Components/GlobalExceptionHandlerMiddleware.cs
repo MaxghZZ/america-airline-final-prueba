@@ -1,13 +1,13 @@
 using System.Net.Mime;
 using System.Text.Json;
-using Acme.Center.Platform.Resources.Errors;
-using Acme.Center.Platform.Resources.Shared;
+using AmericanAirlines.FleetManagement.u12345.Resources.Errors;
+using AmericanAirlines.FleetManagement.u12345.Resources.Shared;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Localization;
 
 // For OperationCanceledException
 
-namespace Acme.Center.Platform.Shared.Infrastructure.Pipeline.Middleware.Components;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Pipeline.Middleware.Components;
 
 /// <summary>
 ///     Global Exception Handling Middleware

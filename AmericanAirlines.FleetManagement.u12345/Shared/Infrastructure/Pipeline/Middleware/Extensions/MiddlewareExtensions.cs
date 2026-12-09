@@ -1,6 +1,6 @@
-using Acme.Center.Platform.Shared.Infrastructure.Pipeline.Middleware.Components;
+using AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Pipeline.Middleware.Components;
 
-namespace Acme.Center.Platform.Shared.Infrastructure.Pipeline.Middleware.Extensions;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Pipeline.Middleware.Extensions;
 
 /// <summary>
 ///     Middleware extensions

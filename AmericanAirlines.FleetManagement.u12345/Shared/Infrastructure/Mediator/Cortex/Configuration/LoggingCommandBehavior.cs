@@ -1,7 +1,7 @@
 using Cortex.Mediator.Commands;
 using Microsoft.Extensions.Logging;
 
-namespace Acme.Center.Platform.Shared.Infrastructure.Mediator.Cortex.Configuration;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Mediator.Cortex.Configuration;
 
 /// <summary>
 ///     Pipeline behavior that logs the execution start and completion of commands.

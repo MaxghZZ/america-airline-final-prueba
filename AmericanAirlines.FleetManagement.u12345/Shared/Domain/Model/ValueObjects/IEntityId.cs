@@ -1,4 +1,4 @@
-namespace Acme.Center.Platform.Shared.Domain.Model.ValueObjects;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Domain.Model.ValueObjects;
 
 /// <summary>
 ///     Represents a strongly-typed entity identifier contract.

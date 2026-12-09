@@ -1,4 +1,4 @@
-namespace Acme.Center.Platform.Shared.Domain.Model.Errors;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Domain.Model.Errors;
 
 public enum EErrorType
 {

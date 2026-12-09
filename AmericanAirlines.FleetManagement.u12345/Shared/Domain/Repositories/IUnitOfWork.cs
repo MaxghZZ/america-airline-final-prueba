@@ -1,4 +1,4 @@
-namespace Acme.Center.Platform.Shared.Domain.Repositories;
+namespace AmericanAirlines.FleetManagement.u12345.Shared.Domain.Repositories;
 
 /// <summary>
 ///     Unit of work interface for all repositories
