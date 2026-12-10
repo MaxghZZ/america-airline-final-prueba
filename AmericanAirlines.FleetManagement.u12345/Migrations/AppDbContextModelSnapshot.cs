@@ -56,6 +56,50 @@ namespace AmericanAirlines.FleetManagement.u12345.Migrations
                     b.ToTable("aircraft");
                 });
 
+            modelBuilder.Entity("AmericanAirlines.FleetManagement.u12345.FlightOperations.Domain.Model.Aggregates.Flight", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasColumnName("id");
+
+                    b.Property<int>("AircraftId")
+                        .HasColumnType("int")
+                        .HasColumnName("aircraft_id");
+
+                    b.Property<DateTimeOffset?>("CreatedAt")
+                        .HasColumnType("datetime")
+                        .HasColumnName("created_at");
+
+                    b.Property<DateTime>("DepartureTime")
+                        .HasColumnType("datetime(6)")
+                        .HasColumnName("departure_time");
+
+                    b.Property<string>("FlightNumber")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)")
+                        .HasColumnName("flight_number");
+
+                    b.Property<string>("FlightStatus")
+                        .IsRequired()
+                        .HasColumnType("longtext")
+                        .HasColumnName("flight_status");
+
+                    b.Property<int>("PassengerCount")
+                        .HasColumnType("int")
+                        .HasColumnName("passenger_count");
+
+                    b.Property<DateTimeOffset?>("UpdatedAt")
+                        .HasColumnType("datetime")
+                        .HasColumnName("updated_at");
+
+                    b.HasKey("Id")
+                        .HasName("p_k_flights");
+
+                    b.ToTable("flights");
+                });
+
             modelBuilder.Entity("AmericanAirlines.FleetManagement.u12345.Fleet.Domain.Model.Aggregates.Aircraft", b =>
                 {
                     b.OwnsOne("AmericanAirlines.FleetManagement.u12345.Fleet.Domain.Model.ValueObjects.Period", "MaintenancePeriod", b1 =>
