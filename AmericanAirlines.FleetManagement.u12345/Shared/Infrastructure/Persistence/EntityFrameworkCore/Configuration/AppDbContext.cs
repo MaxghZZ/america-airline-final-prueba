@@ -1,4 +1,5 @@
 using AmericanAirlines.FleetManagement.u12345.Fleet.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
+using AmericanAirlines.FleetManagement.u12345.FlightOperations.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 using AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 using AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Persistence.EntityFrameworkCore.Interceptors;
 using Microsoft.EntityFrameworkCore;
@@ -33,6 +34,7 @@ public class AppDbContext(DbContextOptions options) : DbContext(options)
     protected override void OnModelCreating(ModelBuilder builder)
     {
         base.OnModelCreating(builder);
+        builder.ApplyFlightOperationsConfiguration();
 
         builder.ApplyFleetConfiguration();
         // General Naming Convention for the database objects
