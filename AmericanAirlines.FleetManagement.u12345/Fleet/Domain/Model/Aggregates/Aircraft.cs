@@ -34,5 +34,22 @@ public partial class Aircraft : AggregateRoot
     {
         return ActiveFlightId is null;
     }
+    
+    public void AssignFlight(int flightId)
+    {
+        if (ActiveFlightId == flightId)
+        {
+            return;
+        }
+    
+        if (ActiveFlightId is not null)
+        {
+            throw new InvalidOperationException(
+                "The aircraft already has an active flight."
+            );
+        }
+    
+        ActiveFlightId = flightId;
+    }
 
 }

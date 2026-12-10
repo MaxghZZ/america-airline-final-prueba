@@ -41,7 +41,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="FlightOperations\Application\" />
       <Folder Include="FlightOperations\Infrastructure\" />
       <Folder Include="FlightOperations\Interfaces\" />
     </ItemGroup>
