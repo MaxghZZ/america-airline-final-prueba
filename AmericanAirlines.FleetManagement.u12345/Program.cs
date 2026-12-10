@@ -1,9 +1,16 @@
+using AmericanAirlines.FleetManagement.u12345.Fleet.Application.Acl;
 using AmericanAirlines.FleetManagement.u12345.Fleet.Application.Internal.QueryServices;
 using AmericanAirlines.FleetManagement.u12345.Fleet.Application.QueryServices;
 using AmericanAirlines.FleetManagement.u12345.Fleet.Domain.Repositories;
 using AmericanAirlines.FleetManagement.u12345.Fleet.Infrastructure.Persistence.EntityFrameworkCore.Configuration;
 using AmericanAirlines.FleetManagement.u12345.Fleet.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
+using AmericanAirlines.FleetManagement.u12345.Fleet.Interfaces.Acl;
+using AmericanAirlines.FleetManagement.u12345.FlightOperations.Application.CommandServices;
+using AmericanAirlines.FleetManagement.u12345.FlightOperations.Application.Internal.CommandServices;
+using AmericanAirlines.FleetManagement.u12345.FlightOperations.Domain.Repositories;
+using AmericanAirlines.FleetManagement.u12345.FlightOperations.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 using AmericanAirlines.FleetManagement.u12345.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration;
+using Cortex.Mediator.DependencyInjection;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
@@ -12,8 +19,20 @@ using Scalar.AspNetCore;
 
 
 
+// =====================================
 var builder = WebApplication.CreateBuilder(args);
+// =====================================
 
+
+// Fleet ACL
+builder.Services.AddScoped<IFleetContextFacade, FleetContextFacade>();
+
+// Flight Operations
+builder.Services.AddScoped<IFlightRepository, FlightRepository>();
+builder.Services.AddScoped<IFlightCommandService, FlightCommandService>();
+
+// Event handling
+builder.Services.AddCortexMediator([typeof(Program)]);
 
 // ========================
 // Controllers and API documentation
