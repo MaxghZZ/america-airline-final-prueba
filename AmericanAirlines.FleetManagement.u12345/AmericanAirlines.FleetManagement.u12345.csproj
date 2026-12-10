@@ -41,7 +41,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Fleet\Application\" />
       <Folder Include="Fleet\Infrastructure\" />
       <Folder Include="Fleet\Interfaces\" />
     </ItemGroup>
