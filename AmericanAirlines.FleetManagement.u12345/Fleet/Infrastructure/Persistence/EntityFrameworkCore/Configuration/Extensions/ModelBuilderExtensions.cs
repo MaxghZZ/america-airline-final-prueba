@@ -25,6 +25,9 @@ public static class ModelBuilderExtensions
             
             aircraft.OwnsOne(a => a.MaintenancePeriod, period =>
             {
+                period.WithOwner().HasForeignKey("AircraftId");
+                period.Property<int>("AircraftId").HasColumnName("id");
+
                 period.Property(p => p.StartDate).IsRequired();
                 period.Property(p => p.EndDate).IsRequired();
             });
